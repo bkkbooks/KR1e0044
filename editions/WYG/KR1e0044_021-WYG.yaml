@@ -1,0 +1,20 @@
+canonical_identifier: bkk:krp/KR1e0044/WYG/v1/juan/21
+seq: 21
+front:
+  text: 欽定四庫全書
+  hash: sha256:64d9ff2e7643d8cd3464e7f4c9e75c7d6d85eb6ee80c540d6dcbeeab187b9ddc
+  markers:
+  - {type: page-break, offset: 0, content: '', id: KR1e0044_WYG_021-1a, image: WYG0153/WYG0153-0447c.png}
+body:
+  text: 春秋左傳要義卷二十一宋魏了翁撰闕春秋左傳要義卷二十一
+  hash: sha256:4d9bde28f6e2039daab01b7330f2051a90684d6c5bc07a9712959c5c69f35665
+metadata:
+  title: 春秋左傳要義
+  edition:
+    short: WYG
+    label: 【四庫全書・文淵閣】
+  date: '2015-08-24 22:14:08.292657'
+  source:
+    repository: kanripo
+    path: KR1e0044/KR1e0044_021.txt
+hash: sha256:43e81e7ef0d6c392c1361223914d0f2cf1bbc262904702fcd3d73dcc12b1f501

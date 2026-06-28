@@ -1,0 +1,21 @@
+canonical_identifier: bkk:krp/KR1e0044/krp/v1/juan/18
+seq: 18
+front:
+  text: 欽定四庫全書
+  hash: sha256:64d9ff2e7643d8cd3464e7f4c9e75c7d6d85eb6ee80c540d6dcbeeab187b9ddc
+  markers:
+  - {type: page-break, offset: 0, content: '', id: KR1e0044_WYG_018-1a, image: WYG0153/WYG0153-0446a.png}
+body:
+  text: 春秋左傳要義卷十八宋魏了翁撰闕春秋左傳要義卷十八
+  hash: sha256:a375248cc11171c50f18d530277ee0ca0def7d9a872ee70c52cb74ee3f9e8cd6
+metadata:
+  title: 春秋左傳要義
+  edition:
+    short: krp
+  base_edition: WYG
+  date: '2015-08-24 22:14:08.292657'
+  juan_title: 卷十八原闕
+  source:
+    repository: kanripo
+    path: KR1e0044/KR1e0044_018.txt
+hash: sha256:b88d1910e2625167a3c4221cb3da69a933b337badde3913062fe8a88da42981e

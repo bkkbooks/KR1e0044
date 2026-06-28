@@ -1,0 +1,20 @@
+canonical_identifier: bkk:krp/KR1e0044/WYG/v1/juan/19
+seq: 19
+front:
+  text: 欽定四庫全書
+  hash: sha256:64d9ff2e7643d8cd3464e7f4c9e75c7d6d85eb6ee80c540d6dcbeeab187b9ddc
+  markers:
+  - {type: page-break, offset: 0, content: '', id: KR1e0044_WYG_019-1a, image: WYG0153/WYG0153-0446c.png}
+body:
+  text: 春秋左傳要義卷十九宋魏了翁撰闕春秋左傳要義卷十九
+  hash: sha256:3448beab71363b764e4631dc26b1a89852abbe41a1cc5b903dc9bc4da247d16a
+metadata:
+  title: 春秋左傳要義
+  edition:
+    short: WYG
+    label: 【四庫全書・文淵閣】
+  date: '2015-08-24 22:14:08.292657'
+  source:
+    repository: kanripo
+    path: KR1e0044/KR1e0044_019.txt
+hash: sha256:52eb634862267629bfbb36e41c9e49cad8232a9dabd1802ef014945632f263aa
