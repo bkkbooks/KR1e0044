@@ -7,14 +7,17 @@ markers:
 
       ', id: KR1e0044_krp_032-bkkkrnewl1}
   - {type: line-break, offset: 0, content: '', id: KR1e0044_WYG_032-1a01}
+  - {type: substitution, offset: 0, original: 寳, replacement: 寶, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20', entry: vf-16794}}
   - {type: 'kr:newline', offset: 21, content: '
 
       ', id: KR1e0044_krp_032-bkkkrnewl2}
   - {type: line-break, offset: 21, content: '', id: KR1e0044_WYG_032-1a02}
+  - {type: substitution, offset: 22, original: 㞐, replacement: 居, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20', entry: vf-20141}}
   - {type: 'kr:newline', offset: 42, content: '
 
       ', id: KR1e0044_krp_032-bkkkrnewl3}
   - {type: line-break, offset: 42, content: '', id: KR1e0044_WYG_032-1a03}
+  - {type: substitution, offset: 61, original: 奸, replacement: 姦, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20', entry: vf-16421}}
   - {type: 'kr:newline', offset: 63, content: '
 
       ', id: KR1e0044_krp_032-bkkkrnewl4}
@@ -31,6 +34,8 @@ markers:
 
       ', id: KR1e0044_krp_032-bkkkrnewl7}
   - {type: line-break, offset: 126, content: '', id: KR1e0044_WYG_032-1a07}
+  - {type: substitution, offset: 135, original: 懐, replacement: 懷, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20', entry: vf-20626}}
+  - {type: substitution, offset: 142, original: 予, replacement: 豫, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20', entry: vf-20745}}
   - {type: 'kr:newline', offset: 147, content: '
 
       ', id: KR1e0044_krp_032-bkkkrnewl8}
@@ -47,4 +52,4 @@ markers:
 
       ', id: KR1e0044_krp_032-bkkkrnewl11}
   back: []
-hash: sha256:e3a3978e0a96d8c6af87eda797bc9116db23bcb7d415d7fd5a487398cf0c976f
+hash: sha256:18236398bf1c3c999178c97706fa15d79d64db70e152ab0f11b6fb99063e95ca
